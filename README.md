@@ -64,28 +64,6 @@
 
 <br/>
 
-<!-- ═══════════════════════ TECH STACK ═══════════════════════ -->
-
-<h2 align="center">💻 Tech Stack & Tools</h2>
-
-<p align="center">
-  <i>Technologies I'm learning, exploring and building with.</i>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,sql" alt="Programming Languages and Frameworks"/>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,fastapi" alt="Developer Tools"/>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws" alt="Cloud and Development Tools"/>
-</p>
-
-<br/>
-
 <!-- ═══════════════════════ GITHUB STATISTICS ═══════════════════════ -->
 
 <h2 align="center">📊 GitHub Analytics</h2>
